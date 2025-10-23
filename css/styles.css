@@ -1,0 +1,131 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h1, h2 {
+    color: #005f8d;
+}
+
+p {
+    margin: 10px 0;
+}
+
+nav {
+    background-color: #005f8d;
+    padding: 10px 0;
+}
+
+.nav {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+    padding: 0 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #007bbd;
+}
+
+nav a.active {
+    background-color: white;
+    color: #005f8d;
+    font-weight: bold;
+}
+
+
+.wrapper {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+
+p::first-line {
+    font-weight: bold;
+}
+
+p::first-letter {
+    font-size: 2em;
+    font-weight: bold;
+    color: #007bbd;
+    float: left;
+    margin-right: 5px;
+}
+
+.servicios {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.servicios::before {
+    content: "--> ";
+    color: #007bbd;
+}
+
+.servicios::after {
+    content: " <--";
+    color: #007bbd;
+}
+
+a:link {
+    color: #007bbd;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: orange;
+}
+
+ol.tareas li:nth-child(odd) {
+    background-color: #f0f0f0;
+}
+
+ol.tareas li:nth-child(even) {
+    background-color: #e0e0e0;
+}
+
+ol.tareas li {
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+ol.tareas li::before {
+    content: "==> ";
+    color: #007bbd;
+    font-weight: bold;
+}
+
+ol.tareas li:hover {
+    background-color: #d0d0d0;
+    cursor: pointer;
+}
+
+ol.tareas li.hecha::after {
+    content: " ✔";
+    color: green;
+    font-weight: bold;
+}
